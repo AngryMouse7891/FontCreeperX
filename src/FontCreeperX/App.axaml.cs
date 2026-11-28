@@ -2,7 +2,7 @@ using Avalonia;
 using Avalonia.Controls.ApplicationLifetimes;
 using Avalonia.Markup.Xaml;
 
-namespace FontCreeper;
+namespace FontCreeperX;
 
 public partial class App : Application
 {

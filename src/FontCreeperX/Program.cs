@@ -1,7 +1,7 @@
 ﻿using Avalonia;
 using System;
 
-namespace FontCreeper;
+namespace FontCreeperX;
 
 class Program
 {

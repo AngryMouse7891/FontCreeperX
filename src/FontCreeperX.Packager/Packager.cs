@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.Text;
 using System.IO.Compression;
-namespace FontCreeper.Packager;
+namespace FontCreeperX.Packager;
 
 public class Packager
 {
