@@ -1,6 +1,6 @@
 <Solution>
   <Folder Name="/src/">
-    <Project Path="src/FontCreeper.Packager/FontCreeper.Packager.csproj" />
-    <Project Path="src/FontCreeper/FontCreeper.csproj" />
+    <Project Path="src/FontCreeperX.Packager/FontCreeperX.Packager.csproj" />
+    <Project Path="src/FontCreeperX/FontCreeperX.csproj" />
   </Folder>
 </Solution>
