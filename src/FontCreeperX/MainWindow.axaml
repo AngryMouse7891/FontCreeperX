@@ -1,10 +1,61 @@
-<Window xmlns="https://github.com/avaloniaui"
+<sukiUi:SukiWindow xmlns="https://github.com/avaloniaui"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:sukiUi="clr-namespace:SukiUI.Controls;assembly=SukiUI"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
         x:Class="FontCreeperX.MainWindow"
-        Title="FontCreeperX">
-    Welcome to Avalonia!
-</Window>
+        Title="FontCreeperX"
+        IsMenuVisible="True">
+    <sukiUi:SukiWindow.MenuItems>
+        <MenuItem Header="文件">
+            <MenuItem Header="新建" />
+            <MenuItem Name="menuOpen" Header="打开" Click="menuOpen_Click" />
+            <MenuItem Header="保存" />
+            <MenuItem Name="menuExit" Header="退出" Click="menuExit_Click" />
+        </MenuItem>
+        <MenuItem Header="编辑">
+            <MenuItem Header="复制" />
+            <MenuItem Header="粘贴" />
+            <MenuItem Header="删除" />
+        </MenuItem>
+    </sukiUi:SukiWindow.MenuItems>
+    <Grid Margin="40">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"/> <!-- 随A内容自动宽 -->
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="Auto"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="40" />
+            <RowDefinition Height="40" />
+            <RowDefinition Height="40" />
+            <RowDefinition Height="40" />
+            <RowDefinition Height="40" />
+            <RowDefinition Height="40" />
+        </Grid.RowDefinitions>
+        <Label Content="*" Grid.Column="0" Grid.Row="0" Foreground="Red" FontSize="16" Margin="0,0,0,10" />
+        <Label Content="生成的资源包名" Grid.Column="1" Grid.Row="0" FontSize="16" Margin="0,0,0,10"/>
+        <TextBox Name="fontPackNameTextBox" Grid.Column="2" Width="350" Grid.Row="0" Margin="10,0,0,10" />
+        <Label Content="*" Grid.Column="0" Grid.Row="1" Foreground="Red" FontSize="16" Margin="0,0,0,10" />
+        <Label Content="字体文件路径" Grid.Column="1" Grid.Row="1" FontSize="16" Margin="0,0,0,10"/>
+        <TextBox Name="fontfileTextBox" Grid.Column="2" Width="350" Grid.Row="1" Margin="10,0,0,10" />
+        <Button Content="浏览..." Name="fontfileBrowseButton" Grid.Column="3" Grid.Row="1" FontSize="12" Click="fontfileBrowseButton_Click" Margin="10,0,0,5"/>
+        <Label Content="*" Grid.Column="0" Grid.Row="2" Foreground="Red" FontSize="16" Margin="0,0,0,10" />
+        <Label Content="打包输出目录" Grid.Column="1" Grid.Row="2" FontSize="16" Margin="0,0,0,10"/>
+        <TextBox Name="outDirTextBox" Grid.Column="2" Width="350" Grid.Row="2" Margin="10,0,0,10" />
+        <Button Content="浏览..." Name="outDirBrowseButton" Grid.Column="3" Grid.Row="2" FontSize="12" Click="outDirBrowseButton_Click" Margin="10,0,0,5"/>
+        <Label Content="*" Grid.Column="0" Grid.Row="3" Foreground="Red" FontSize="16" Margin="0,0,0,10" />
+        <Label Content="资源包版本格式" Grid.Column="1" Grid.Row="3" FontSize="16" Margin="0,0,0,10"/>
+        <TextBox Name="packFormatTextBox" Grid.Column="2" Width="350" Grid.Row="3" Margin="10,0,0,10" />
+        <Label Content=" " Grid.Column="0" Grid.Row="4" FontSize="16" Margin="0,0,0,10" />
+        <Label Content="资源包图片路径" Grid.Column="1" Grid.Row="4" FontSize="16" Margin="0,0,0,10"/>
+        <TextBox Name="packPngTextBox" Grid.Column="2" Width="350" Grid.Row="4" Margin="10,0,0,10" />
+        <Button Content="浏览..." Name="packPngBrowseButton" Grid.Column="3" Grid.Row="4" FontSize="12" Click="packPngBrowseButton_Click" Margin="10,0,0,5"/>
+        <Label Content=" " Grid.Column="0" Grid.Row="5" FontSize="16" Margin="0,0,0,10" />
+        <Label Content="字体包的描述" Grid.Column="1" Grid.Row="5" FontSize="16" Margin="0,0,0,10"/>
+        <TextBox Name="descTextBox" Grid.Column="2" Width="350" Grid.Row="5" Margin="10,0,0,10" />
+        <CheckBox Content="导出为zip压缩包"></CheckBox>
+    </Grid>
+</sukiUi:SukiWindow>
