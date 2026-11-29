@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 using System.IO;
+using System.Diagnostics;
 
 namespace FontCreeperX.Utils;
 
@@ -31,5 +32,23 @@ public class Dirs
         }
 
         return home;
+    }
+}
+
+public class WebBrowser
+{
+    public static void open(string url)
+    {
+        // .NET 6 及以上版本，可直接使用静态方法
+        if (OperatingSystem.IsWindows())
+            Process.Start(new ProcessStartInfo(url) { UseShellExecute = true });
+        else if (OperatingSystem.IsLinux())
+            Process.Start("xdg-open", url);
+        else if (OperatingSystem.IsMacOS())
+            Process.Start("open", url);
+    }
+    public static void openRepo()
+    {
+        open("https://github.com/AngryMouse7891/FontCreeperX.git");
     }
 }
