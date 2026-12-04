@@ -2,22 +2,23 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:sukiUi="clr-namespace:SukiUI.Controls;assembly=SukiUI"
+        xmlns:i="https://github.com/projektanker/icons.avalonia"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
         x:Class="FontCreeperX.MainWindow"
         Title="FontCreeperX"
         IsMenuVisible="True">
     <sukiUi:SukiWindow.MenuItems>
-        <MenuItem Header="文件">
-            <MenuItem Header="新建" />
-            <MenuItem Name="menuOpen" Header="打开" Click="menuOpen_Click" />
-            <MenuItem Header="保存" />
+        <MenuItem i:MenuItem.Icon="fa-regular fa-file" Header="文件">
+            <MenuItem i:MenuItem.Icon="fa-solid fa-file" Header="新建" HotKey="Ctrl+N"/>
+            <MenuItem i:MenuItem.Icon="fa-solid fa-folder-open" Name="menuOpen" Header="打开..." Click="menuOpen_Click" HotKey="Ctrl+O"/>
+            <MenuItem i:MenuItem.Icon="fa-solid fa-save" Header="保存" HotKey="Ctrl+S"/>
             <MenuItem Name="menuExit" Header="退出" Click="menuExit_Click" />
         </MenuItem>
-        <MenuItem Header="编辑">
-            <MenuItem Header="复制" />
-            <MenuItem Header="粘贴" />
-            <MenuItem Header="删除" />
+        <MenuItem i:MenuItem.Icon="fa-regular fa-edit" Header="编辑">
+            <MenuItem i:MenuItem.Icon="fa-solid fa-copy" Header="复制" />
+            <MenuItem i:MenuItem.Icon="fa-solid fa-paste" Header="粘贴" />
+            <MenuItem i:MenuItem.Icon="fa-solid fa-trash" Header="删除" />
         </MenuItem>
     </sukiUi:SukiWindow.MenuItems>
     <Grid Margin="40">
@@ -28,6 +29,7 @@
             <ColumnDefinition Width="Auto"/>
         </Grid.ColumnDefinitions>
         <Grid.RowDefinitions>
+            <RowDefinition Height="40" />
             <RowDefinition Height="40" />
             <RowDefinition Height="40" />
             <RowDefinition Height="40" />
@@ -56,6 +58,6 @@
         <Label Content=" " Grid.Column="0" Grid.Row="5" FontSize="16" Margin="0,0,0,10" />
         <Label Content="字体包的描述" Grid.Column="1" Grid.Row="5" FontSize="16" Margin="0,0,0,10"/>
         <TextBox Name="descTextBox" Grid.Column="2" Width="350" Grid.Row="5" Margin="10,0,0,10" />
-        <CheckBox Content="导出为zip压缩包"></CheckBox>
+        <CheckBox Content="导出为zip压缩包" Grid.Row="6" Grid.Column="1" Margin="0,0,0,10"></CheckBox>
     </Grid>
 </sukiUi:SukiWindow>
