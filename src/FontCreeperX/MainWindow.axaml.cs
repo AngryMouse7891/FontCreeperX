@@ -1,5 +1,6 @@
 using System;
 using System.IO;
+using System.Reflection;
 using System.Web;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
@@ -10,10 +11,12 @@ namespace FontCreeperX;
 
 public partial class MainWindow : SukiWindow
 {
+    Version version = Assembly.GetExecutingAssembly().GetName().Version;
     public MainWindow()
     {
         InitializeComponent();
         outDirTextBox.Text = Path.Combine(Utils.Dirs.GetHomeDirectory(), "Documents");
+        this.Title=$"FontCreeperX v{version}";
     }
     private void menuExit_Click(object? sender, RoutedEventArgs e)
     {
