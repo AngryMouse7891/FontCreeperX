@@ -36,6 +36,7 @@
             <RowDefinition Height="40" />
             <RowDefinition Height="40" />
             <RowDefinition Height="40" />
+            <RowDefinition Height="40" />
         </Grid.RowDefinitions>
         <Label Content="*" Grid.Column="0" Grid.Row="0" Foreground="Red" FontSize="16" Margin="0,0,0,10" />
         <Label Content="生成的资源包名" Grid.Column="1" Grid.Row="0" FontSize="16" Margin="0,0,0,10"/>
@@ -59,5 +60,6 @@
         <Label Content="字体包的描述" Grid.Column="1" Grid.Row="5" FontSize="16" Margin="0,0,0,10"/>
         <TextBox Name="descTextBox" Grid.Column="2" Width="350" Grid.Row="5" Margin="10,0,0,10" />
         <CheckBox Content="导出为zip压缩包" Grid.Row="6" Grid.Column="1" Margin="0,0,0,10"></CheckBox>
+        <Button Content="开始打包" Grid.Row="7" Grid.Column="1" Margin="0,0,0,10" />
     </Grid>
 </sukiUi:SukiWindow>
